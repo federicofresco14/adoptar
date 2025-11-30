@@ -29,7 +29,7 @@ adoptar/
 ### Instalación
 ```bash
 # Clonar repositorio
-git clone https://github.com/tu-usuario/adoptar.git
+git clone https://github.com/federicofresco14/adoptar.git
 cd adoptar
 
 # Instalar dependencias
